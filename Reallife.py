@@ -1,0 +1,1 @@
+food = str (input("Enter a food "))
